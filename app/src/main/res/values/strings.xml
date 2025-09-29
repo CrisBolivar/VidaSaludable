@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">VidaSaludable</string>
+    <string name="btn_iniciar">Iniciar sesión</string>
+    <string name="btn_ejercicios">Ejercicios</string>
+    <string name="btn_meditacion">Meditación</string>
+    <string name="btn_recetas">Recetas</string>
+    <string name="btn_progreso">Tu progreso</string>
+</resources>
